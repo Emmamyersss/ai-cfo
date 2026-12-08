@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "AI CFO",
+    "slug": "ai-cfo",
+    "scheme": "aicfo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "plugins": ["expo-router"],
+    "experiments": {"typedRoutes": true},
+    "web": {"bundler": "metro"}
+  }
+}

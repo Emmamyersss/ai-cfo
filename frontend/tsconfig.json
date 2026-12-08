@@ -1,0 +1,5 @@
+{
+  "compilerOptions": {"strict": true, "baseUrl": ".", "paths": {"@/*": ["./*"]}, "jsx": "react-native", "moduleResolution": "bundler", "noEmit": true, "target": "es2020", "lib": ["es2020", "dom"]},
+  "extends": "expo/tsconfig.base",
+  "include": ["**/*.ts", "**/*.tsx"]
+}
